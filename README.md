@@ -39,7 +39,7 @@ Youtube link below:
 Hotkeys require the [NorthernUI Hotkeys](https://www.nexusmods.com/oblivion/mods/51534) addon.
 
 ## Build
-**Windows:** run `build_windows.bat C:\path\to\OblivionFolder` (does steps 2-4 below with `tools/regen_gen.py`, no WSL needed; set `ANDROID_HOME` first). Linux/macOS: `python3 tools/regen_gen.py GAME` or `tools/regen_gen.sh GAME`.
+**Windows:** run `build_windows.bat C:\path\to\OblivionFolder` (does steps 2-4 below with `tools/regen_gen.py`, no WSL needed; set `ANDROID_HOME` first). **Linux/macOS:** `python3 tools/regen_gen.py GAME` or `tools/regen_gen.sh GAME`.
 
 1. Put in one folder `GAME`: `Oblivion.exe`, `d3dx9_27.dll` (32-bit, DirectX June 2010 redist), `binkw32.dll`.
 2. `pip install capstone==5.0.9 pefile==2024.8.26`, then `tools/regen_gen.sh GAME` (discovery takes minutes, not hours; lifting ~10 min; ~190 MB of C for the exe).
